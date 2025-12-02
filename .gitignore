@@ -1,0 +1,34 @@
+# Checkpoints
+checkpoint-*/
+
+# Training runs
+runs/
+
+# PyTorch files
+*.pt
+*.pth
+*.bin
+
+# TensorBoard event files
+events.out.tfevents.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
